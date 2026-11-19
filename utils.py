@@ -8,6 +8,8 @@ from google import genai
 load_dotenv()
 
 MODEL_NAMES = [
+    "claude-fable-5-2",
+    "claude-opus-5-5",
     "claude-sonnet-5-5",
     "claude-sonnet-5",
     "claude-opus-4-6",
@@ -21,6 +23,9 @@ MODEL_NAMES = [
     "claude-3-5-sonnet-20240620",
     "claude-3-5-haiku-20241022",
     
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gemini-4-carbon",
     "gemini-4-argon",
     "gemini-3.5-flash",
     "gemini-3.1-pro-preview",
