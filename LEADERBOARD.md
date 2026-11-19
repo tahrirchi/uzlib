@@ -2,14 +2,18 @@
 
 | **Model Name** | **Organization** | **All** | **Correct word** | **Meaning** | **Meaning in context** | **Fill in** |
 |:--------------:|:----------------:|:-------:|:----------------:|:-----------:|:----------------------:|:-----------:|
-| [Gemini 4 Argon](https://aistudio.google.com/prompts/new_chat?model=gemini-4-argon) | Google | **0.8436** | **0.8414** | 0.8475 | **0.9028** | **0.8077** |
-| [Gemini 3 Pro](https://aistudio.google.com/prompts/new_chat?model=gemini-3-pro-preview) | Google | 0.8264 |*0.8215 | **0.8644** | 0.875 | 0.7308 |
+| [Gemini 4 Carbon](https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon) | Google | **0.8522** | **0.8448** | **0.8983** | 0.9028 | 0.7885 |
+| [Gemini 4 Argon](https://aistudio.google.com/prompts/new_chat?model=gemini-4-argon) | Google | 0.8436 | 0.8414 | 0.8475 | 0.9028 | **0.8077** |
+| [Gemini 4 Neon](https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon) | Google | 0.8415 | 0.8381 | 0.8517 | **0.9167** | 0.7885 |
+| [Gemini 3 Pro](https://aistudio.google.com/prompts/new_chat?model=gemini-3-pro-preview) | Google | 0.8264 | 0.8215 | 0.8644 | 0.875 | 0.7308 |
+| [Gemini 4 Hydrogen](https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen) | Google | 0.8227 | 0.8135 | 0.8814 | **0.9167** | 0.6923 |
 | [Gemini 3.7 Flash](https://aistudio.google.com/prompts/new_chat?model=gemini-3.7-flash) | Google | 0.8092 | 0.8061 | 0.8432 | 0.8472 | 0.6923 |
 | [GPT-6 Luna](https://platform.openai.com/playground/chat?models=gpt-6-luna) | OpenAI | 0.8087 | 0.8101 | 0.822 | 0.9028 | 0.5769 |
 | [Gemini 3 Flash](https://aistudio.google.com/prompts/new_chat?model=gemini-3-flash-preview) | Google | 0.7953 | 0.7941 | 0.8517 | 0.7083 | 0.6923 |
 | [Gemini 3.1 Pro](https://aistudio.google.com/prompts/new_chat?model=gemini-3.1-pro-preview) | Google | 0.7818 | 0.7801 | 0.8263 | 0.6944 | 0.75 |
 | [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) | Anthropic | 0.7813 | 0.7861 | 0.7797 | 0.7917 | 0.6346 |
 | [Muse Spark 1.3](https://research.meta.ai/blog/introducing-muse-spark-1-3) | Meta | 0.7775 | 0.7835 | 0.7797 | 0.7083 | 0.6923 |
+| [Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5) | Anthropic | 0.7743 | 0.7668 | 0.8178 | 0.8333 | 0.7115 |
 | [Gemini 3.5 Flash](https://aistudio.google.com/prompts/new_chat?model=gemini-3.5-flash) | Google | 0.7614 | 0.7588 | 0.8008 | 0.69447639 | 0.6538 |
 | [DeepSeek V4.1 Flash](https://api-docs.deepseek.com/) | DeepSeek | 0.7480 | 0.7548 | 0.7458 | 0.7222 | 0.5962 |
 | [GPT-5.6 Luna](https://openrouter.ai/openai/gpt-5.6-luna) | OpenAI | 0.7141 | 0.7282 | 0.6653 | 0.7639 | 0.4615 |
