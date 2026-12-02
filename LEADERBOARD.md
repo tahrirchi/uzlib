@@ -15,6 +15,7 @@
 | [Muse Spark 1.3](https://research.meta.ai/blog/introducing-muse-spark-1-3) | Meta | 0.7775 | 0.7835 | 0.7797 | 0.7083 | 0.6923 |
 | [Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5) | Anthropic | 0.7743 | 0.7668 | 0.8178 | 0.8333 | 0.7115 |
 | [Gemini 3.5 Flash](https://aistudio.google.com/prompts/new_chat?model=gemini-3.5-flash) | Google | 0.7614 | 0.7588 | 0.8008 | 0.69447639 | 0.6538 |
+| [Ziyo-4B](https://huggingface.co/Saidakmal/Ziyo-4B) | Saidakmal | 0.7534 | 0.7575 | 0.75 | 0.8333 | 0.5385 |
 | [DeepSeek V4.1 Flash](https://api-docs.deepseek.com/) | DeepSeek | 0.7480 | 0.7548 | 0.7458 | 0.7222 | 0.5962 |
 | [GPT-5.6 Luna](https://openrouter.ai/openai/gpt-5.6-luna) | OpenAI | 0.7141 | 0.7282 | 0.6653 | 0.7639 | 0.4615 |
 | [DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) | DeepSeek | 0.7088 | 0.7222 | 0.6653 | 0.6944 | 0.5385 |

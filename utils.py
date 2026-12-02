@@ -114,6 +114,7 @@ MODEL_NAMES = [
     "microsoft/phi-4",
 
     "NeuronUz/NeuronAI-Uzbek",
+    "Saidakmal/Ziyo-4B",
 
     "muse-spark-1.3-contributor",
    
@@ -143,7 +144,8 @@ def get_client(model_name: str):
             client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
         elif "mistral" in model_name or "behbudiy" in model_name or "Qwen3-4B" in model_name \
-            or "llama-3.2" in model_name.lower() or "bxod" in model_name or "NeuronAI" in model_name:
+            or "llama-3.2" in model_name.lower() or "bxod" in model_name or "NeuronAI" in model_name \
+            or "Ziyo" in model_name:
             # Note: This uses hardcoded values which might need configuration
             client = OpenAI(
                 api_key="token-abc123",
@@ -227,6 +229,19 @@ def send_request(prompt: str, model_name: str):
 
             return response.choices[0].message.content
         
+        elif 'ziyo' in model_name.lower():
+            # Saidakmal/Ziyo-4B (Qwen3.5-4B based) via a local OpenAI-compatible server (vLLM / sglang);
+            # no system prompt, thinking disabled
+            response = client.chat.completions.create(
+                model=model_name,
+                temperature=1,
+                top_p=0.95,
+                max_completion_tokens=256,
+                messages=[{"role": "user", "content": prompt}],
+                extra_body={"chat_template_kwargs": {"enable_thinking": False}},
+            )
+            return response.choices[0].message.content
+
         elif 'neuronai' in model_name.lower() or 'neuronuz' in model_name.lower():
             # NeuronUz/NeuronAI-Uzbek model via vLLM
             # Uses Qwen3 base, so disable thinking and use system prompt
